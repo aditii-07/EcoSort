@@ -39,20 +39,20 @@ Try EcoSort here:
 
 EcoSort classifies images into the following 12 categories:
 
-| No. | Waste Category | Recommended Bin |
-|---:|---|---|
-| 1 | Battery | Special Care Waste |
-| 2 | Biological | Wet Waste |
-| 3 | Glass | Dry Waste |
-| 4 | Cardboard | Dry Waste |
-| 5 | Clothes | Dry Waste |
-| 6 | Metal | Dry Waste |
-| 7 | Paper | Dry Waste |
-| 8 | Plastic | Dry Waste |
-| 9 | Shoes | Dry Waste |
-| 10 | Trash | Dry Waste |
-| 11 | E-Waste | Special Care Waste |
-| 12 | Biomedical | Special Care Waste |
+| No. | Waste Category |
+|---:|---|
+| 1 | Battery |
+| 2 | Biological |
+| 3 | Glass |
+| 4 | Cardboard |
+| 5 | Clothes |
+| 6 | Metal |
+| 7 | Paper |
+| 8 | Plastic |
+| 9 | Shoes |
+| 10 | Trash |
+| 11 | E-Waste |
+| 12 | Biomedical |
 
 *Note: The application withholds automatic bin recommendations when model confidence is below 50%. General trash classification also requires manual verification.*
 
@@ -95,24 +95,6 @@ The selected images were divided into three subsets:
 - **Training:** Used for model training.
 - **Validation:** Used for validation during model development.
 - **Testing:** Used for model evaluation.
-
-The split distribution is shown below.
-
-| Waste Category | Training | Validation | Testing | Total |
-|---|---:|---:|---:|---:|
-| Battery | 400 | 100 | 100 | 600 |
-| Biological | 400 | 100 | 100 | 600 |
-| Glass | 400 | 100 | 100 | 600 |
-| Cardboard | 400 | 100 | 100 | 600 |
-| Clothes | 400 | 100 | 100 | 600 |
-| Metal | 400 | 100 | 100 | 600 |
-| Paper | 400 | 100 | 100 | 600 |
-| Plastic | 400 | 100 | 100 | 600 |
-| Shoes | 400 | 100 | 100 | 600 |
-| Trash | 302 | 75 | 76 | 453 |
-| E-Waste | 400 | 100 | 100 | 600 |
-| Biomedical | 400 | 100 | 100 | 600 |
-| **Total** | **4,702** | **1,175** | **1,176** | **7,053** |
 
 ## 🛠️ Technology Stack
 
