@@ -18,12 +18,6 @@ The application classifies waste into **12 categories** and maps the predicted c
 
 EcoSort aims to make waste identification and segregation easier through an interactive web application built using Streamlit and TensorFlow.
 
-## 🚀 Live Application
-
-Try EcoSort here:
-
-**[https://ecosort-lkzkhpsedujfmpcgu7fkuy.streamlit.app/](https://ecosort-lkzkhpsedujfmpcgu7fkuy.streamlit.app/)**
-
 ## ✨ Features
 
 - **AI-Based Waste Classification:** Identifies waste materials from uploaded images using a trained deep learning model.
